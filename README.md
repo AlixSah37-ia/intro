@@ -1,2 +1,2 @@
-# intro
-indrodução da materia de cdd 
+# introducaoDataScience
+Arquivos necessários para as aulas iniciais de Introdução a Ciências de Dados
